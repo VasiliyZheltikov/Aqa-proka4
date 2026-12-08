@@ -1,0 +1,1 @@
+[{"uid":"652645360b894dd6","name":"Успешная отправка простой формы регистрации","time":{"start":1796773128087,"stop":1796773132758,"duration":4671},"status":"passed","severity":"normal"},{"uid":"ae3dee40d934a5ba","name":"Успешная отправка формы регистрации с валидацией","time":{"start":1796773132888,"stop":1796773134828,"duration":1940},"status":"passed","severity":"normal"}]
